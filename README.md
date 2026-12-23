@@ -17,7 +17,11 @@ Mostly Windows internals, x86-64, and the occasional cursed PE file.
 
 **stack**
 
-`C++` `Rust` `Python` `x86-64` `WinDbg` `IDA` `Ghidra`
+`C++` `Rust` `Python` `C#` `Go` `x86-64` `WinDbg` `IDA` `Ghidra`
+
+**projects**
+
+- [`drydock`](https://github.com/Scady-Fsecuty/drydock) — static PE analyzer: sections, entropy, imports, packers, protections, heuristics & risk verdict, with GUI, CLI and an MCP server for LLM agents.
 
 **reading**
 
